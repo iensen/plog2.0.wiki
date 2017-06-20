@@ -11,7 +11,7 @@ Installation Instructions
 Install cmake (version 3.5.1 or later)
 Install C++ (version 5.4.0 or later)
 
-1. Clone this repository: git clone --recursive https://github.com/iensen/plog2.0/
+1. Clone this repository:` git clone --recursive https://github.com/iensen/plog2.0/`
 2. Install the prerequisites: 
 
     (a) Tbb library (libtbb-dev in debian linux)
