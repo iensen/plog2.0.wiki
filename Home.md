@@ -37,8 +37,11 @@ For example, to run the program squirrel.plog from the provided examples, put th
 You should see the output as follows:
 
 `./plog1 squirrel.plog`
+
 `REWRITING IS NOT IMPLEMENTED YET`
+
 `CHECKING IS NOT IMPLEMENTED YET`
+
 `answer: 0.143820`
 
 `0.143820` the is probability of the squirrel finding the nut on 15-th day (as requested by the program;)
