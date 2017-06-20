@@ -31,6 +31,19 @@ To run a program stored in file program.plog (any other file name and extension 
 
 ` plog1 program.plog `
 
+For example, to run the program squirrel.plog from the provided examples, put the file squirrel.plog in the same folder with plog1 solver binary, and run:
+
+
+You should see the output as follows:
+
+`./plog1 squirrel.plog`
+`REWRITING IS NOT IMPLEMENTED YET`
+`CHECKING IS NOT IMPLEMENTED YET`
+`answer: 0.143820`
+
+`0.143820` the is probability of the squirrel finding the nut on 15-th day (as requested by the program;)
+ 
+ 
 A manual on the new language syntax will be added soon.
 The solver is currently under development and may contain bugs.
 Please email them to me: evgenii.balai[at]ttu.edu
