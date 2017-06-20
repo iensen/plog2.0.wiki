@@ -1,12 +1,12 @@
 Welcome to the plog2.0 wiki!
 
-Links:
+## Links:
 
 [Source Code](https://github.com/iensen/plog2.0)
 
 [Program Examples](https://github.com/iensen/plog2.0/tree/master/plogapp/tests)
 
-Installation Instructions
+## Installation Instructions
 
 Install cmake (version 3.5.1 or later)
 
@@ -26,7 +26,8 @@ Install P-log2.0:
 6. Find the binary file named plog1 in the current folder
 
 
-Running Instructions
+## Running Instructions
+
 To run a program stored in file program.plog (any other file name and extension will work as well), run the solver:
 
 ` plog1 program.plog `
@@ -46,8 +47,10 @@ You should see the output as follows:
 
 `0.143820` the is probability of the squirrel finding the nut on 15-th day (as requested by the program;)
  
- 
+
 A manual on the new language syntax will be added soon.
+
+## Bugs
 The solver is currently under development and may contain bugs.
 Please email them to me: evgenii.balai[at]ttu.edu
  
