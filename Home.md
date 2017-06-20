@@ -4,7 +4,7 @@ Links:
 
 [Source Code](https://github.com/iensen/plog2.0)
 
-[Program Examples](https://github.com/iensen/plog2.0)
+[Program Examples](https://github.com/iensen/plog2.0/tree/master/plogapp/tests)
 
 Installation Instructions
 
