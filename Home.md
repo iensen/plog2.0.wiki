@@ -6,7 +6,7 @@ Welcome to the plog2.0 wiki!
 
 [Program Examples](https://github.com/iensen/plog2.0/tree/master/plogapp/tests)
 
-[Installation Instructions] (https://github.com/iensen/plog2.0/wiki/Installation-Instructions)
+[Installation Instructions](https://github.com/iensen/plog2.0/wiki/Installation-Instructions)
 
 ## Running Instructions
 
