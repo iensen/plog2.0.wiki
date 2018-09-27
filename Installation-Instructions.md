@@ -1,9 +1,5 @@
 
 
-
-
-## Installation Instructions
-
 Install cmake (version 3.5.1 or later)
 
 Install C++ (version 5.4.0 or later)
