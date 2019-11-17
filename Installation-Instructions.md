@@ -17,7 +17,7 @@ To install the libraries in Debian Linux or Ubuntu, run:
     sudo apt-get install python-dev
 ```
 
-To install the libraries in Centos or Ubuntu, run:
+To install the libraries in Centos Linux, run:
 ```bash
     sudo yum install tbb-devel
     sudo yum install python-devel
