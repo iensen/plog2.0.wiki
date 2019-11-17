@@ -11,9 +11,10 @@ Install P-log2.0:
     (a) Tbb library 
     (b) Python 2.7 library 
 To install the libraries in Debian Linux or Ubuntu, run:
+```bash
     sudo apt-get install libtbb-dev
     sudo apt-get install python-dev
-
+```
 
 3. Go to the repository root: (plog2.0 folder).
 4. Run cmake .
