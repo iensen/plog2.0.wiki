@@ -10,13 +10,23 @@ Install P-log2.0:
 
     (a) Tbb library 
     (b) Python 2.7 library 
+
 To install the libraries in Debian Linux or Ubuntu, run:
 ```bash
     sudo apt-get install libtbb-dev
     sudo apt-get install python-dev
 ```
 
+To install the libraries in Centos or Ubuntu, run:
+```bash
+    sudo yum install tbb-devel
+    sudo yum install python-devel
+```
+
 3. Go to the repository root: (plog2.0 folder).
-4. Run cmake .
+4. Run cmake . (or cmake3, dependending on the version you have.)
 5. Run make
-6. Find the binary file named plog1 in the current folder
+6. Find the binary file named plog2 in the current folder
+
+We have verified that the above instructions work in Ubuntu 18.04, and 
+centos-release-7-7.1908.0.el7.centos.x86_64,
