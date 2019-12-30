@@ -31,6 +31,6 @@ A manual on the new language syntax will be added soon.
 
 ## Bugs
 The solver is currently under development and may contain bugs.
-Please email them to me: evgenii.balai[at]ttu.edu
+Please email them to me: evgbalai[at]ttu.edu
  
 
