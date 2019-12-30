@@ -8,7 +8,7 @@ Welcome to the plog2.0 wiki!
 
 [Installation Instructions](https://github.com/iensen/plog2.0/wiki/Installation-Instructions)
 
-[System Manual](https://github.com/iensen/plog2.0/blob/master/Manual/Plog_Manual.pdf)
+[User Manual](https://github.com/iensen/plog2.0/blob/master/Manual/Plog_Manual.pdf)
 
 ## Running Instructions
 
