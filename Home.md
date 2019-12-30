@@ -8,6 +8,8 @@ Welcome to the plog2.0 wiki!
 
 [Installation Instructions](https://github.com/iensen/plog2.0/wiki/Installation-Instructions)
 
+[System Manual](https://github.com/iensen/plog2.0/blob/master/Manual/Plog_Manual.pdf)
+
 ## Running Instructions
 
 To run a program stored in file program.plog (any other file name and extension will work as well), run the solver:
