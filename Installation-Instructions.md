@@ -28,7 +28,7 @@ To install the libraries in Centos Linux, run:
 5. Run make
 6. Find the binary file named plog2 in the current folder
 
-Steps 3-6 can also be accomplished using <a href="https://www.jetbrains.com/?from=Plog"> Clion</a> IDE. Use File->Open. Choose the folder from Plog containing CMakeLists.txt.
+Steps 3-6 can also be accomplished using <a href="https://www.jetbrains.com/?from=Plog"> Clion IDE developed by Jetbrains</a>. Use File->Open. Choose the folder from Plog containing CMakeLists.txt.
 Then choose configuration named "plog2" and build the project. 
 
 
