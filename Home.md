@@ -4,7 +4,7 @@ Welcome to the plog2.0 wiki!
 
 The authors would like to thank 
 <p align="center">
- <img src="https://raw.githubusercontent.com/iensen/plog2.0/master/jetbrains.png" width="193" height="130" >
+ <img src="https://raw.githubusercontent.com/iensen/plog2.0/master/jetbrains.png" width="20%" height="20%" >
 </p>
 
 for providing a free open source license for CLion IDE which is used to develop this project.
