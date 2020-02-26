@@ -1,5 +1,14 @@
 Welcome to the plog2.0 wiki!
 
+## Acknowledgements
+
+The authors would like to thank 
+<p align="center">
+ <img src="https://raw.githubusercontent.com/iensen/plog2.0/master/jetbrains.png" width="193" height="130" >
+</p>
+
+for providing a free open source license for CLion IDE which is used to develop this project.
+
 ## Links:
 
 [Source Code](https://github.com/iensen/plog2.0)
@@ -13,6 +22,8 @@ Welcome to the plog2.0 wiki!
 ## Running Instructions
 
 To run a program stored in file program.plog (any other file name and extension will work as well), run the solver:
+
+
 
 ` plog2 program.plog `
 
@@ -32,5 +43,4 @@ A manual on the new language syntax will be added soon.
 ## Bugs
 The solver is currently under development and may contain bugs.
 Please email them to me: evgbalai[at]ttu.edu
- 
 
