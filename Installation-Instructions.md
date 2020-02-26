@@ -30,5 +30,7 @@ To install the libraries in Centos Linux, run:
 
 Steps 3-6 can also be accomplished using <a href = https://www.jetbrains.com/?from=Plog"> Clion</a> IDE. Use File->Open. Choose the folder from Plog containing CMakeLists.txt.
 Then choose configuration named "plog2" and build the project. 
+
+
 We have verified that the above instructions work in Ubuntu 18.04, and 
 centos-release-7-7.1908.0.el7.centos.x86_64,
