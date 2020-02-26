@@ -1,13 +1,6 @@
 Welcome to the plog2.0 wiki!
 
-## Acknowledgements
 
-The authors would like to thank 
-<p align="center">
- <img src="https://raw.githubusercontent.com/iensen/plog2.0/master/jetbrains.png" width="20%" height="20%" >
-</p>
-
-for providing a free open source license for CLion IDE which is used to develop this project.
 
 ## Links:
 
@@ -44,3 +37,14 @@ A manual on the new language syntax will be added soon.
 The solver is currently under development and may contain bugs.
 Please email them to me: evgbalai[at]ttu.edu
 
+
+## Acknowledgements
+
+The authors would like to thank 
+<p align="center">
+<a href = "https://www.jetbrains.com/?from=Plog">
+ <img src="https://raw.githubusercontent.com/iensen/plog2.0/master/jetbrains.png" width="20%" height="20%" >
+</a>
+</p>
+
+for providing a free open source license for CLion IDE which is used to develop this project.
