@@ -11,7 +11,7 @@ Install P-log2.0:
 4. Run make
 5. Find the binary file named plog2 in the current folder
 
-Steps 3-5 can also be accomplished using <a href="https://www.jetbrains.com/?from=Plog"> Clion IDE developed by Jetbrains</a>. Use File->Open. Choose plog2.0 folder containing CMakeLists.txt.
+Steps 3-5 can also be accomplished using <a href="https://www.jetbrains.com/?from=Plog"> Clion IDE developed by Jetbrains</a>. Use File->Open menu to open a folder containing CMakeLists.txt.
 Then choose configuration named "plog2" and build the project. 
 
 
