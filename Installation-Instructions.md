@@ -6,27 +6,10 @@ Install C++ (version 4.9.2 20150212 or later to support C++14)
 
 Install P-log2.0:
 1. Clone this repository:` git clone --recursive https://github.com/iensen/plog2.0/`
-2. Install the prerequisites: 
-
-    (a) Tbb library 
-    (b) Python 2.7 library 
-
-To install the libraries in Debian Linux or Ubuntu, run:
-```bash
-    sudo apt-get install libtbb-dev
-    sudo apt-get install python-dev
-```
-
-To install the libraries in Centos Linux, run:
-```bash
-    sudo yum install tbb-devel
-    sudo yum install python-devel
-```
-
-3. Go to the repository root: (plog2.0 folder).
-4. Run cmake . (or cmake3, dependending on the version you have.)
-5. Run make
-6. Find the binary file named plog2 in the current folder
+2. Go to the repository root: (plog2.0 folder).
+3. Run cmake . (or cmake3, dependending on the version you have.)
+4. Run make
+5. Find the binary file named plog2 in the current folder
 
 Steps 3-6 can also be accomplished using <a href="https://www.jetbrains.com/?from=Plog"> Clion IDE developed by Jetbrains</a>. Use File->Open. Choose plog2.0 folder containing CMakeLists.txt.
 Then choose configuration named "plog2" and build the project. 
